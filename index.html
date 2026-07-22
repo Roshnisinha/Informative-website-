@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>सुवर्ण गाव अभियान बहुउद्देशीय सेवाभावी संस्था</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts for Marathi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#d97706',
+                            saffron: '#ea580c',
+                            navy: '#0f172a',
+                            blue: '#1e3a8a',
+                            light: '#f8fafc',
+                            card: '#ffffff',
+                            green: '#15803d'
+                        }
+                    },
+                    fontFamily: {
+                        devanagari: ['Noto Sans Devanagari', 'Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        
+        .page-section {
+            display: none;
+            animation: fadeIn 0.4s ease-in-out forwards;
+        }
+        
+        .page-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .nav-link.active-nav {
+            background-color: #ea580c;
+            color: #ffffff;
+            font-weight: 600;
+            box-shadow: 0 4px 6px -1px rgba(234, 88, 12, 0.3);
+        }
+
+        .gradient-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #9a3412 100%);
+        }
+
+        .gradient-card-header {
+            background: linear-gradient(135deg, #ea580c 0%, #d97706 100%);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <!-- TOP HEADER / LOGO BAR -->
+    <header class="bg-slate-900 text-white border-b border-amber-600/30 py-4 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-4 text-center md:text-left">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 bg-gradient-to-tr from-amber-500 to-orange-600 rounded-full flex items-center justify-center p-1 shadow-lg shrink-0">
+                    <div class="w-full h-full bg-slate-900 rounded-full flex flex-col items-center justify-center border border-amber-300/40">
+                        <i class="fa-solid font-bold text-2xl sm:text-3xl text-amber-400 fa-hands-holding-child"></i>
+                    </div>
+                </div>
+                <div>
+                    <span class="inline-block px-3 py-0.5 bg-amber-500/20 text-amber-300 text-xs font-semibold rounded-full mb-1">
+                        सबका साथ, सबका विकास...!
+                    </span>
+                    <h1 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-amber-400 tracking-tight leading-tight">
+                        सुवर्ण गाव अभियान बहुउद्देशीय सेवाभावी संस्था
+                    </h1>
+                    <p class="text-xs sm:text-sm text-slate-300 flex items-center justify-center md:justify-start gap-1 mt-0.5">
+                        <i class="fa-solid fa-location-dot text-amber-400"></i>
+                        महाराष्ट्र राज्य संचलित मुख्य कार्यालय (राहाता, जि. अहमदनगर)
+                    </p>
+                </div>
+            </div>
+
+            <!-- Header Quick Info -->
+            <div class="hidden lg:flex items-center gap-6 text-sm border-l border-slate-700 pl-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">संपर्क क्रमांक</div>
+                        <div class="font-semibold text-amber-300">9403828151</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">ई-मेल आयडी</div>
+                        <div class="font-semibold text-amber-300">sgabss.mhs@gmail.com</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- STICKY NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-slate-800 text-white shadow-xl border-b border-amber-500/20">
+        <div class="max-w-7xl mx-auto px-2 sm:px-4">
+            <div class="flex items-center justify-between h-14">
+                
+                <!-- Desktop Navigation Links -->
+                <div class="hidden lg:flex items-center space-x-1 w-full justify-between text-sm font-medium">
+                    <button onclick="switchTab('home')" id="nav-home" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5 active-nav">
+                        <i class="fa-solid fa-house text-xs"></i> मुख्य पृष्ठ
+                    </button>
+                    <button onclick="switchTab('about')" id="nav-about" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-info text-xs"></i> आमच्याबद्दल
+                    </button>
+                    <button onclick="switchTab('legal')" id="nav-legal" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-scale-balanced text-xs"></i> कायदेशीर मान्यता
+                    </button>
+                    <button onclick="switchTab('initiatives')" id="nav-initiatives" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-hand-holding-heart text-xs"></i> गाव अभियान उपक्रम
+                    </button>
+                    <button onclick="switchTab('industry')" id="nav-industry" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-industry text-xs"></i> उद्योग समूह
+                    </button>
+                    <button onclick="switchTab('schemes')" id="nav-schemes" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-building-columns text-xs"></i> शासकीय योजना
+                    </button>
+                    <button onclick="switchTab('downloads')" id="nav-downloads" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-file-arrow-down text-xs"></i> डाउनलोड
+                    </button>
+                    <button onclick="switchTab('contact')" id="nav-contact" class="nav-link px-3 py-2 rounded-md hover:bg-amber-600 transition duration-150 flex items-center gap-1.5">
+                        <i class="fa-solid fa-address-book text-xs"></i> संपर्क
+                    </button>
+                </div>
+
+                <!-- Mobile Header Label & Toggle -->
+                <div class="flex lg:hidden items-center justify-between w-full">
+                    <span class="text-sm font-bold text-amber-400 flex items-center gap-2">
+                        <i class="fa-solid fa-compass"></i> मेनू निवडा
+                    </span>
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="text-slate-200 hover:text-white p-2 rounded-md focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-3 pt-2 space-y-1 border-t border-slate-700">
+                <button onclick="switchTab('home'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-house w-5 text-amber-400"></i> मुख्य पृष्ठ
+                </button>
+                <button onclick="switchTab('about'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-circle-info w-5 text-amber-400"></i> आमच्याबद्दल
+                </button>
+                <button onclick="switchTab('legal'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-scale-balanced w-5 text-amber-400"></i> कायदेशीर मान्यता
+                </button>
+                <button onclick="switchTab('initiatives'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-hand-holding-heart w-5 text-amber-400"></i> गाव अभियान उपक्रम
+                </button>
+                <button onclick="switchTab('industry'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-industry w-5 text-amber-400"></i> उद्योग समूह (२२ कंपन्या)
+                </button>
+                <button onclick="switchTab('schemes'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-building-columns w-5 text-amber-400"></i> शासकीय योजना
+                </button>
+                <button onclick="switchTab('downloads'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-file-arrow-down w-5 text-amber-400"></i> डाउनलोड
+                </button>
+                <button onclick="switchTab('contact'); toggleMobileMenu();" class="w-full text-left px-3 py-2 rounded-md text-sm font-medium hover:bg-amber-600 flex items-center gap-2 text-slate-200">
+                    <i class="fa-solid fa-address-book w-5 text-amber-400"></i> संपर्क
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTAINER FOR TABS -->
+    <main class="flex-grow">
+
+        <!-- ================= PAGE 1: HOME PAGE ================= -->
+        <div id="page-home" class="page-section active">
+            
+            <!-- Hero Banner -->
+            <section class="gradient-hero text-white py-16 sm:py-20 px-4 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                <div class="max-w-5xl mx-auto text-center relative z-10 space-y-6">
+                    <span class="inline-block px-4 py-1.5 bg-amber-500/20 text-amber-300 font-semibold text-sm rounded-full border border-amber-400/30 shadow-inner">
+                        <i class="fa-solid fa-award mr-1"></i> महाराष्ट्रातील अग्रणी सामाजिक चळवळ
+                    </span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                        सुवर्ण गाव अभियान बहुउद्देशीय सेवाभावी संस्था
+                    </h2>
+                    <p class="text-base sm:text-xl text-slate-200 max-w-3xl mx-auto font-light leading-relaxed">
+                        महाराष्ट्रातील ग्रामीण विकास, रोजगार निर्मिती, महिला सक्षमीकरण आणि शासकीय योजनांचा लाभ प्रत्येक नागरिकापर्यंत पोहोचविण्यासाठी कटिबद्ध.
+                    </p>
+                    <div class="flex flex-wrap items-center justify-center gap-4 pt-4">
+                        <button onclick="switchTab('about')" class="px-6 py-3.5 bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white font-bold rounded-lg shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-circle-info mr-2"></i> आमच्याबद्दल जाणून घ्या
+                        </button>
+                        <button onclick="switchTab('contact')" class="px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-amber-400 font-bold rounded-lg border border-amber-500/40 shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-phone mr-2"></i> थेट संपर्क करा
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Counter Stats Bar -->
+            <section class="bg-amber-600 text-white py-10 shadow-lg">
+                <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-4 bg-amber-700/40 rounded-xl border border-amber-400/20 backdrop-blur-sm">
+                        <div class="text-3xl sm:text-4xl font-extrabold text-amber-200 flex items-center justify-center">
+                            <span class="counter" data-target="500">0</span>+
+                        </div>
+                        <p class="text-sm font-medium mt-1 text-amber-100">गावे</p>
+                    </div>
+                    <div class="p-4 bg-amber-700/40 rounded-xl border border-amber-400/20 backdrop-blur-sm">
+                        <div class="text-3xl sm:text-4xl font-extrabold text-amber-200 flex items-center justify-center">
+                            <span class="counter" data-target="25000">0</span>+
+                        </div>
+                        <p class="text-sm font-medium mt-1 text-amber-100">लाभार्थी कुटुंब</p>
+                    </div>
+                    <div class="p-4 bg-amber-700/40 rounded-xl border border-amber-400/20 backdrop-blur-sm">
+                        <div class="text-3xl sm:text-4xl font-extrabold text-amber-200 flex items-center justify-center">
+                            <span class="counter" data-target="22">0</span>
+                        </div>
+                        <p class="text-sm font-medium mt-1 text-amber-100">उद्योग प्रकल्प</p>
+                    </div>
+                    <div class="p-4 bg-amber-700/40 rounded-xl border border-amber-400/20 backdrop-blur-sm">
+                        <div class="text-3xl sm:text-4xl font-extrabold text-amber-200 flex items-center justify-center">
+                            <span class="counter" data-target="10">0</span>+
+                        </div>
+                        <p class="text-sm font-medium mt-1 text-amber-100">वर्षांचा कार्य अनुभव</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Intro & Mission -->
+            <section class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-md border border-slate-200">
+                    <div class="max-w-3xl border-l-4 border-amber-500 pl-4 mb-6">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">संस्थेचा अल्प परिचय (Welcome)</h2>
+                        <p class="text-amber-600 font-semibold text-lg mt-1">सबका साथ, सबका विकास</p>
+                    </div>
+                    <p class="text-base sm:text-lg text-slate-700 leading-relaxed mb-4">
+                        मा. प्रधानमंत्री नरेंद्रजी मोदी साहेब यांचे स्वप्न साकार करण्यासाठी महाराष्ट्र राज्यातील सर्वात मोठी लोककल्याणकारी योजना - <strong>सुवर्ण गाव अभियान योजना</strong> यशस्वीपणे राबवली जात आहे.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        ही संस्था संपूर्ण महाराष्ट्रात गरीब, निराधार आणि पात्र कुटुंबांना केंद्र व राज्य सरकारच्या विविध कल्याणकारी योजनांचा थेट लाभ मिळवून देण्यासाठी आणि त्यांच्या हक्काचा शाश्वत रोजगार सुरू करण्यासाठी निरंतर कटिबद्ध आहे.
+                    </p>
+                </div>
+
+                <!-- Latest News & Updates -->
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 rounded-2xl p-6 sm:p-8 border border-amber-200 shadow-sm">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-amber-500 text-white flex items-center justify-center text-xl shadow">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-900">📢 ताज्या घडामोडी व सूचना</h2>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white p-5 rounded-xl border border-amber-200/80 shadow-sm hover:shadow-md transition">
+                            <span class="text-xs font-semibold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-full">१० जुलै २०२६</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">मोफत गाव सर्वेक्षण मोहीम</h3>
+                            <p class="text-sm text-slate-600 mt-1">अहमदनगर जिल्ह्यातील नवीन गावांमध्ये सर्वेक्षण मोहीम वेगाने सुरू करण्यात आली आहे.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl border border-amber-200/80 shadow-sm hover:shadow-md transition">
+                            <span class="text-xs font-semibold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-full">०५ जुलै २०२६</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">महिला रोजगार प्रशिक्षण</h3>
+                            <p class="text-sm text-slate-600 mt-1">महिलांसाठी विशेष स्वयंरोजगार व कौशल्य विकास प्रशिक्षण शिबिर आयोजित केले जात आहे.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl border border-amber-200/80 shadow-sm hover:shadow-md transition">
+                            <span class="text-xs font-semibold text-amber-700 bg-amber-100 px-2.5 py-1 rounded-full">०१ जुलै २०२६</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">सरकारी योजना नोंदणी</h3>
+                            <p class="text-sm text-slate-600 mt-1">सर्व पात्र लाभार्थ्यांनी आवश्यक कागदपत्रांसह मुख्य कार्यालयात अर्ज सादर करावेत.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonials -->
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center mb-8">लाभार्थ्यांचे अनुभव (Testimonials)</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <p class="text-slate-600 italic mb-4">"सुवर्ण गाव अभियानामुळे मला शासकीय योजनेचा लाभ अतिशय सहज व जलद मिळाला. संस्थेचे मनःपूर्वक आभार."</p>
+                            <div class="border-t border-slate-100 pt-3">
+                                <h4 class="font-bold text-slate-800">– श्री. राम शिंदे</h4>
+                                <span class="text-xs text-amber-600 font-medium">अहमदनगर</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <p class="text-slate-600 italic mb-4">"ग्रामीण भागातील महिलांसाठी रोजगाराची नवीन संधी उपलब्ध करून दिल्याबद्दल संस्थेचे विशेष आभार."</p>
+                            <div class="border-t border-slate-100 pt-3">
+                                <h4 class="font-bold text-slate-800">– सौ. कविता पाटील</h4>
+                                <span class="text-xs text-amber-600 font-medium">राहाता</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <p class="text-slate-600 italic mb-4">"सर्व्हेक्षणापासून ते प्रत्यक्ष योजनेचा लाभ मिळेपर्यंत संस्थेच्या टीमने आम्हाला पूर्ण सहकार्य केले."</p>
+                            <div class="border-t border-slate-100 pt-3">
+                                <h4 class="font-bold text-slate-800">– श्री. संजय जाधव</h4>
+                                <span class="text-xs text-amber-600 font-medium">श्रीरामपूर</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="bg-gradient-to-r from-slate-900 to-amber-950 text-white rounded-2xl p-8 sm:p-12 text-center shadow-xl space-y-6">
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-amber-400">आजच सुवर्ण गाव अभियानाशी जोडा!</h2>
+                    <p class="text-slate-300 max-w-2xl mx-auto text-base sm:text-lg">
+                        शासकीय योजनांचा लाभ, रोजगाराच्या संधी आणि ग्रामीण विकासासाठी आजच आमच्याशी संपर्क साधून सहभाग नोंदवा.
+                    </p>
+                    <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+                        <button onclick="switchTab('contact')" class="px-6 py-3 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold rounded-lg shadow transition">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> संपर्क साधा
+                        </button>
+                        <button onclick="switchTab('downloads')" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-500/30 font-bold rounded-lg shadow transition">
+                            <i class="fa-solid fa-download mr-2"></i> अर्ज डाउनलोड करा
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 2: ABOUT US PAGE ================= -->
+        <div id="page-about" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">आमच्याबद्दल (About Us)</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">ग्रामीण विकास, सामाजिक सेवा आणि रोजगार निर्मितीसाठी समर्पित संस्था.</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <!-- Background & History -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-md border border-slate-200 space-y-6">
+                    <h2 class="text-2xl font-bold text-slate-900 border-b pb-3">संस्थेची पार्श्वभूमी व प्रेरणा</h2>
+                    <p class="text-slate-700 leading-relaxed text-base">
+                        आमच्या संस्थेची पायाभरणी व सामाजिक कार्याची प्रेरणा <strong>कै. वाल्मिक हरिभाऊ निकम</strong> (माजी चेअरमन, खादी ग्राम उद्योग संघ श्रीरामपूर, १९७१-७२) यांच्या सुसंस्कृत विचारांतून झाली आहे. त्यांच्याच प्रेरणेने संस्थापक अध्यक्ष <strong>मा.श्री. सुनिल वाल्मिक निकम</strong> यांनी या भव्य लोककल्याणकारी अभियानाचे नियोजन व लेखन केले आहे.
+                    </p>
+                </div>
+
+                <!-- Vision & Mission Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-2xl p-8 shadow-md border border-amber-200">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-900 mb-3">आमची दृष्टी (Vision)</h2>
+                        <p class="text-slate-600 leading-relaxed">
+                            ग्रामीण भागातील प्रत्येक नागरिक शिक्षित, स्वावलंबी, निरोगी आणि आर्थिकदृष्ट्या सक्षम व्हावा तसेच प्रत्येक गावाचा सर्वांगीण विकास व्हावा ही आमच्या संस्थेची दृष्टी आहे.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-8 shadow-md border border-amber-200">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-4">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-900 mb-3">आमचे ध्येय (Mission)</h2>
+                        <p class="text-slate-600 leading-relaxed">
+                            समाजातील सर्व घटकांना शासकीय योजनांची माहिती उपलब्ध करून देणे, महिलांचे सक्षमीकरण, युवकांना रोजगाराच्या संधी उपलब्ध करून देणे, शेतकऱ्यांना मार्गदर्शन करणे आणि ग्रामीण विकासासाठी विविध उपक्रम राबविणे हे आमचे ध्येय आहे.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Core Committee -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-md border border-slate-200">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-3">मुख्य व्यवस्थापन समिती (Core Committee)</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-slate-50 p-6 rounded-xl border-t-4 border-amber-500 shadow-sm text-center">
+                            <div class="w-16 h-16 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mx-auto mb-3">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-800">संस्थापक अध्यक्ष / चेअरमन</h3>
+                            <p class="text-amber-700 font-bold mt-1">मा.श्री. सुनिल वाल्मिक निकम</p>
+                            <p class="text-xs text-slate-500 mt-1">(रा. उंदिरगाव, ता. श्रीरामपूर)</p>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-xl border-t-4 border-amber-500 shadow-sm text-center">
+                            <div class="w-16 h-16 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mx-auto mb-3">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-800">व्हाईस चेअरमन</h3>
+                            <p class="text-amber-700 font-bold mt-1">मा.श्री. आण्णासाहेब कोंडाजी पाकतोडे</p>
+                        </div>
+                        <div class="bg-slate-50 p-6 rounded-xl border-t-4 border-amber-500 shadow-sm text-center">
+                            <div class="w-16 h-16 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mx-auto mb-3">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-800">सचिव</h3>
+                            <p class="text-amber-700 font-bold mt-1">मा.श्री. राजेंद्र नानासाहेब पडोळ पाटील</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Objectives Cards -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-md border border-slate-200">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-3">आमची मुख्य उद्दिष्टे</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-4">
+                            <span class="text-3xl">📘</span>
+                            <div>
+                                <h3 class="font-bold text-slate-800">शैक्षणिक विकास</h3>
+                                <p class="text-sm text-slate-600 mt-1">विद्यार्थ्यांना दर्जेदार शिक्षण व मार्गदर्शन उपलब्ध करून देणे.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-4">
+                            <span class="text-3xl">🏥</span>
+                            <div>
+                                <h3 class="font-bold text-slate-800">आरोग्य जनजागृती</h3>
+                                <p class="text-sm text-slate-600 mt-1">आरोग्य शिबिरे आणि आरोग्य विषयक जनजागृती कार्यक्रम.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-4">
+                            <span class="text-3xl">👩</span>
+                            <div>
+                                <h3 class="font-bold text-slate-800">महिला सक्षमीकरण</h3>
+                                <p class="text-sm text-slate-600 mt-1">महिलांना स्वयंरोजगार व उद्योजकतेचे प्रशिक्षण देणे.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-4">
+                            <span class="text-3xl">👨</span>
+                            <div>
+                                <h3 class="font-bold text-slate-800">युवक विकास</h3>
+                                <p class="text-sm text-slate-600 mt-1">युवकांसाठी कौशल्य विकास आणि करिअर मार्गदर्शन.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-4">
+                            <span class="text-3xl">🌱</span>
+                            <div>
+                                <h3 class="font-bold text-slate-800">पर्यावरण संरक्षण</h3>
+                                <p class="text-sm text-slate-600 mt-1">वृक्षारोपण व पर्यावरण संवर्धनाचे निरंतर उपक्रम.</p>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-4">
+                            <span class="text-3xl">🏘</span>
+                            <div>
+                                <h3 class="font-bold text-slate-800">ग्रामीण विकास</h3>
+                                <p class="text-sm text-slate-600 mt-1">गावांच्या सर्वांगीण विकासासाठी सामाजिक प्रकल्प.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chairman Message -->
+                <div class="bg-amber-500 text-white rounded-2xl p-8 shadow-lg relative overflow-hidden">
+                    <div class="relative z-10 space-y-4">
+                        <i class="fa-solid fa-quote-left text-4xl text-amber-300 opacity-60"></i>
+                        <h2 class="text-xl sm:text-2xl font-bold">अध्यक्षांचा संदेश</h2>
+                        <p class="text-lg italic font-light max-w-3xl leading-relaxed">
+                            "समाजाच्या सर्वांगीण विकासासाठी प्रत्येक नागरिकाने एकत्रितपणे कार्य करणे आवश्यक आहे. आमची संस्था ग्रामीण भागातील प्रत्येक कुटुंबापर्यंत विकासाच्या संधी पोहोचविण्यासाठी पूर्णपणे कटिबद्ध आहे."
+                        </p>
+                        <p class="font-extrabold text-amber-100 pt-2">— मा.श्री. सुनिल वाल्मिक निकम (संस्थापक अध्यक्ष)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 3: LEGAL RECOGNITION PAGE ================= -->
+        <div id="page-legal" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">कायदेशीर मान्यता (Legal Recognition)</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">संस्थेची अधिकृत नोंदणी, शासकीय आदेश व संदर्भ पत्रे</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <!-- Registration Table -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-200">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-3">कायदेशीर नोंदणी व शासकीय आदेश</h2>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-800 text-amber-400 text-sm sm:text-base">
+                                    <th class="p-4 rounded-tl-lg">प्राधिकरण / विभाग (Authority)</th>
+                                    <th class="p-4 rounded-tr-lg">संदर्भ / नोंदणी क्रमांक (Registration & Reference No.)</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200 text-sm sm:text-base text-slate-700">
+                                <tr class="hover:bg-amber-50/50">
+                                    <td class="p-4 font-bold text-slate-900">संस्था नोंदणी (Govt Registration)</td>
+                                    <td class="p-4 font-semibold text-amber-700">महा-268/एफ-25957 (औ.) 2020</td>
+                                </tr>
+                                <tr class="hover:bg-amber-50/50">
+                                    <td class="p-4 font-bold text-slate-900">प्रधान मंत्री कार्यालय (PMO Office)</td>
+                                    <td class="p-4 font-semibold text-slate-800">संदर्भ पत्र क्र. PMOPG/P/2022/2972 (दिनांक २९/०९/२०२२)</td>
+                                </tr>
+                                <tr class="hover:bg-amber-50/50">
+                                    <td class="p-4 font-bold text-slate-900">आदिवासी विकास विभाग (MH Govt)</td>
+                                    <td class="p-4 font-semibold text-slate-800">पत्र क्र. आविवि-०९२२/प्र.क्र.६७/का-०८ (दिनांक १२ सप्टेंबर २०२२)</td>
+                                </tr>
+                                <tr class="hover:bg-amber-50/50">
+                                    <td class="p-4 font-bold text-slate-900">पीजी पोर्टल तक्रार निवारण (PG Portal)</td>
+                                    <td class="p-4 font-semibold text-slate-800">MOPG/D/2022/0195491</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Reference Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800">प्रधानमंत्री कार्यालय (PMO)</h3>
+                        <p class="text-amber-700 font-bold mt-2">PMOPG/P/2022/2972</p>
+                        <p class="text-xs text-slate-500 mt-1">दिनांक : २९ सप्टेंबर २०२२</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-building-flag"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800">आदिवासी विकास विभाग</h3>
+                        <p class="text-amber-700 font-bold mt-2">आविवि-०९२२/प्र.क्र.६७/का-०८</p>
+                        <p class="text-xs text-slate-500 mt-1">दिनांक : १२ सप्टेंबर २०२२</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800">PG Portal Ack.</h3>
+                        <p class="text-amber-700 font-bold mt-2">MOPG/D/2022/0195491</p>
+                        <p class="text-xs text-slate-500 mt-1">अधिकृत शासकीय नोंदणीकृत संदर्भ</p>
+                    </div>
+                </div>
+
+                <!-- Documents List & Transparency -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-200">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-4">पारदर्शकता व अधिकृत कागदपत्रे</h2>
+                    <p class="text-slate-600 mb-6">आमची संस्था पारदर्शक कार्यपद्धतीवर विश्वास ठेवते. सर्व नोंदणी व शासकीय कागदपत्रे आवश्यकतेनुसार नागरिकांना पडताळणीसाठी उपलब्ध आहेत:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-slate-800 font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-600"></i> संस्था नोंदणी प्रमाणपत्र
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-slate-800 font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-600"></i> Trust Registration
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-slate-800 font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-600"></i> PAN Card & Tax Approval
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-slate-800 font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-600"></i> PMO Reference Letter
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-slate-800 font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-600"></i> Tribal Dept Approval
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-slate-800 font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-green-600"></i> PG Portal Acknowledgement
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 4: VILLAGE INITIATIVES PAGE ================= -->
+        <div id="page-initiatives" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">गाव अभियान उपक्रम (Initiatives)</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">ग्रामीण भागाच्या सर्वांगीण विकासासाठी राबविण्यात येणारे सामाजिक उपक्रम</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <!-- Initiatives Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-house-chimney-user"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">१. विनामूल्य घर-घर सर्व्हे</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            ग्रामीण भागातील पात्र व वंचित कुटुंबांचा अचूक डेटा गोळा करण्यासाठी सकाळी ८:०० ते संध्याकाळी ८:०० या वेळेत स्वयंसेवकांमार्फत विनामूल्य सर्वेक्षण केले जाते.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">२. 'अच्छे दिन' विशेष कार्ड</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            सर्वेक्षणात अधिकृतपणे पात्र ठरलेल्या गरीब व निराधार कुटुंबांना हे विशेष कार्ड मुख्य कार्यालयामार्फत वितरित करून योजनांचा लाभ दिला जातो.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md space-y-4">
+                        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">३. ७ दिवसांत त्वरित निवारण</h3>
+                        <p class="text-slate-600 leading-relaxed text-sm">
+                            योजनांचा लाभ मिळण्यात येणाऱ्या अडचणींचे निवारण करण्यासाठी संबंधित शासकीय अधिकाऱ्यांशी समन्वय साधून ७ दिवसांच्या आत तोडगा काढला जातो.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Process Steps -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-md border border-slate-200">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-8 text-center">उपक्रमांची कार्यपद्धती (Step-by-Step Process)</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4 text-center">
+                        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200">
+                            <div class="w-8 h-8 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center mx-auto mb-2">१</div>
+                            <h4 class="font-bold text-slate-800">गाव सर्वेक्षण</h4>
+                            <p class="text-xs text-slate-600 mt-1">घरोघरी जाऊन माहिती गोळा करणे</p>
+                        </div>
+                        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200">
+                            <div class="w-8 h-8 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center mx-auto mb-2">२</div>
+                            <h4 class="font-bold text-slate-800">पात्र लाभार्थी निवड</h4>
+                            <p class="text-xs text-slate-600 mt-1">कागदपत्रांची अचूक पडताळणी</p>
+                        </div>
+                        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200">
+                            <div class="w-8 h-8 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center mx-auto mb-2">३</div>
+                            <h4 class="font-bold text-slate-800">योजनांची माहिती</h4>
+                            <p class="text-xs text-slate-600 mt-1">योग्य योजनेची निवड करणे</p>
+                        </div>
+                        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200">
+                            <div class="w-8 h-8 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center mx-auto mb-2">४</div>
+                            <h4 class="font-bold text-slate-800">योजनेचा लाभ</h4>
+                            <p class="text-xs text-slate-600 mt-1">अर्ज सबमिशन व मंजुरी</p>
+                        </div>
+                        <div class="p-4 bg-amber-50 rounded-xl border border-amber-200">
+                            <div class="w-8 h-8 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center mx-auto mb-2">५</div>
+                            <h4 class="font-bold text-slate-800">रोजगार संधी</h4>
+                            <p class="text-xs text-slate-600 mt-1">उद्योग समूहामध्ये सहभाग</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 5: INDUSTRY GROUP PAGE ================= -->
+        <div id="page-industry" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">सुवर्ण गाव अभियान उद्योग समूह</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">२२ नियोजित औद्योगिक प्रकल्प – ग्रामीण रोजगार व ५०% सवलतीत जीवनावश्यक वस्तू</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <!-- Info Banner -->
+                <div class="bg-amber-500/10 border border-amber-500/30 p-6 rounded-2xl text-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div>
+                        <h3 class="text-lg font-bold text-amber-900">💡 उद्योगांचे प्रमुख उद्दिष्ट:</h3>
+                        <p class="text-sm text-slate-700 mt-1">
+                            पात्र कार्डधारक कुटुंबांना स्थानिक पातळीवर शाश्वत रोजगार देण्याच्या उद्देशाने आणि जीवनावश्यक वस्तू <strong>निम्म्या किमतीत (५०% सवलत)</strong> उपलब्ध करून देण्यासाठी २२ कंपन्यांचे नियोजन.
+                        </p>
+                    </div>
+                    <div class="w-full md:w-72">
+                        <input type="text" id="industry-search" onkeyup="filterIndustries()" placeholder="उद्योग शोधा..." class="w-full px-4 py-2 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-amber-500 text-sm">
+                    </div>
+                </div>
+
+                <!-- 22 Industries Cards Grid -->
+                <div id="industry-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Unit 1 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १</div>
+                        <h3 class="font-bold text-slate-800 text-base">1. सोयाबीन तेल कंपनी</h3>
+                        <p class="text-xs text-slate-500 mt-1">उच्च दर्जाचे खाद्यतेल शुद्धीकरण व उत्पादन.</p>
+                    </div>
+                    <!-- Unit 2 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प २</div>
+                        <h3 class="font-bold text-slate-800 text-base">2. डाळ मिल (मूंग, तूर, चणा)</h3>
+                        <p class="text-xs text-slate-500 mt-1">स्थानिक कडधान्य प्रक्रिया व पॅकिंग उद्योग.</p>
+                    </div>
+                    <!-- Unit 3 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ३</div>
+                        <h3 class="font-bold text-slate-800 text-base">3. मसाले उत्पादन व पॅकिंग</h3>
+                        <p class="text-xs text-slate-500 mt-1">शुद्ध व घरगुती गुणवत्तेचे मसाले.</p>
+                    </div>
+                    <!-- Unit 4 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ४</div>
+                        <h3 class="font-bold text-slate-800 text-base">4. आटा मिल (बेसन, मैदा)</h3>
+                        <p class="text-xs text-slate-500 mt-1">गहू दळण व विविध पीठांचे उत्पादन.</p>
+                    </div>
+                    <!-- Unit 5 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ५</div>
+                        <h3 class="font-bold text-slate-800 text-base">5. शेंगदाणा तेल कंपनी</h3>
+                        <p class="text-xs text-slate-500 mt-1">शुद्ध लाकडी घाणा शेंगदाणा तेल.</p>
+                    </div>
+                    <!-- Unit 6 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ६</div>
+                        <h3 class="font-bold text-slate-800 text-base">6. चहा पावडर कंपनी</h3>
+                        <p class="text-xs text-slate-500 mt-1">गुणवत्तापूर्ण चहा पावडर ब्लेंडिंग.</p>
+                    </div>
+                    <!-- Unit 7 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ७</div>
+                        <h3 class="font-bold text-slate-800 text-base">7. खोबरे तेल व साबण कंपनी</h3>
+                        <p class="text-xs text-slate-500 mt-1">नैसर्गिक तेल व स्वच्छता साबण निर्मिती.</p>
+                    </div>
+                    <!-- Unit 8 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ८</div>
+                        <h3 class="font-bold text-slate-800 text-base">8. शालेय साहित्य मॅन्युफॅक्चरिंग</h3>
+                        <p class="text-xs text-slate-500 mt-1">वही, पुस्तके व शालेय साहित्य निर्मिती.</p>
+                    </div>
+                    <!-- Unit 9 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ९</div>
+                        <h3 class="font-bold text-slate-800 text-base">9. तूर डाळ प्रक्रिया उद्योग</h3>
+                        <p class="text-xs text-slate-500 mt-1">विशेष तूर डाळ ग्रेडिंग व पॅकिंग.</p>
+                    </div>
+                    <!-- Unit 10 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १०</div>
+                        <h3 class="font-bold text-slate-800 text-base">10. दूध डेअरी (पेढा उत्पादन)</h3>
+                        <p class="text-xs text-slate-500 mt-1">दुग्धप्रक्रिया व पेढा निर्मिती केंद्र.</p>
+                    </div>
+                    <!-- Unit 11 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प ११</div>
+                        <h3 class="font-bold text-slate-800 text-base">11. कापड मिल व गारमेंट्स</h3>
+                        <p class="text-xs text-slate-500 mt-1">वस्त्र उद्योग व शिलाई केंद्र.</p>
+                    </div>
+                    <!-- Unit 12 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १२</div>
+                        <h3 class="font-bold text-slate-800 text-base">12. आधुनिक विट भट्टी उद्योग</h3>
+                        <p class="text-xs text-slate-500 mt-1">बांधकामासाठी फ्लाय ॲश व लाल विटा.</p>
+                    </div>
+                    <!-- Unit 13 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १३</div>
+                        <h3 class="font-bold text-slate-800 text-base">13. सिमेंट फॅक्टरी</h3>
+                        <p class="text-xs text-slate-500 mt-1">बांधकाम साहित्य उत्पादन युनिट.</p>
+                    </div>
+                    <!-- Unit 14 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १४</div>
+                        <h3 class="font-bold text-slate-800 text-base">14. खडी क्रशर PLANT</h3>
+                        <p class="text-xs text-slate-500 mt-1">रस्ते व बांधकाम खडी प्लांट.</p>
+                    </div>
+                    <!-- Unit 15 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १५</div>
+                        <h3 class="font-bold text-slate-800 text-base">15. मार्बल व टाईल्स PROCESSING</h3>
+                        <p class="text-xs text-slate-500 mt-1">फरशी व मार्बल प्रोसेसिंग युनिट.</p>
+                    </div>
+                    <!-- Unit 16 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १६</div>
+                        <h3 class="font-bold text-slate-800 text-base">16. डाबर व आयुर्वेदिक उत्पादन</h3>
+                        <p class="text-xs text-slate-500 mt-1">औषधी वनस्पती व आयुर्वेदिक उत्पादने.</p>
+                    </div>
+                    <!-- Unit 17 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १७</div>
+                        <h3 class="font-bold text-slate-800 text-base">17. इलेक्ट्रॉनिक्स प्रॉडक्ट्स</h3>
+                        <p class="text-xs text-slate-500 mt-1">घरगुती लाईट्स व इलेक्ट्रॉनिक्स.</p>
+                    </div>
+                    <!-- Unit 18 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १८</div>
+                        <h3 class="font-bold text-slate-800 text-base">18. पेंट उत्पादन कंपनी</h3>
+                        <p class="text-xs text-slate-500 mt-1">घरगुती व औद्योगिक रंग निर्मिती.</p>
+                    </div>
+                    <!-- Unit 19 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प १९</div>
+                        <h3 class="font-bold text-slate-800 text-base">19. पीव्हीसी पाईप</h3>
+                        <p class="text-xs text-slate-500 mt-1">शेती व बांधकामासाठी PVC पाईप्स.</p>
+                    </div>
+                    <!-- Unit 20 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प २०</div>
+                        <h3 class="font-bold text-slate-800 text-base">20. ॲल्युमिनियम व स्टील भांडी</h3>
+                        <p class="text-xs text-slate-500 mt-1">घरगुती भांडी मॅन्युफॅक्चरिंग.</p>
+                    </div>
+                    <!-- Unit 21 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प २१</div>
+                        <h3 class="font-bold text-slate-800 text-base">21. स्टील मॅन्युफॅक्चरिंग</h3>
+                        <p class="text-xs text-slate-500 mt-1">लोखंडी व स्टील साहित्य निर्मिती.</p>
+                    </div>
+                    <!-- Unit 22 -->
+                    <div class="industry-card bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                        <div class="text-xs font-bold text-amber-600 bg-amber-50 w-fit px-2.5 py-1 rounded-full mb-2">प्रकल्प २२</div>
+                        <h3 class="font-bold text-slate-800 text-base">22. फर्निचर व लाकडी कामे</h3>
+                        <p class="text-xs text-slate-500 mt-1">लाकडी व आधुनिक स्टील फर्निचर.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 text-amber-300 p-4 rounded-xl text-xs sm:text-sm text-center">
+                    📌 <strong>विशेष टीप:</strong> या उत्पादनांचे वितरण व वाटप प्रामुख्याने अशोक आंबेडकर महिला मागासवर्गीय औद्योगिक सहकारी उत्पादक संस्थेच्या सहकार्याने नियंत्रित केले जाईल.
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 6: GOVERNMENT SCHEMES PAGE ================= -->
+        <div id="page-schemes" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">शासकीय योजना माहिती केंद्र</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">केंद्र व महाराष्ट्र शासनाच्या प्रमुख योजनांचे मार्गदर्शन केंद्र</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <!-- Schemes Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Agriculture & Infra -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-amber-500 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-wheat-awn text-amber-600 text-2xl"></i>
+                            <h3 class="text-xl font-bold text-slate-800">शेती व पायाभूत सुविधा</h3>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> पीएम किसान सन्मान निधी योजना</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> कुसुम सोलर पंप योजना</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> जल जीवन मिशन (हर घर जल)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> प्रधानमंत्री आवास योजना (ग्रामीण)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Health & Social Security -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-amber-500 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-heart-pulse text-amber-600 text-2xl"></i>
+                            <h3 class="text-xl font-bold text-slate-800">आरोग्य व सामाजिक सुरक्षा</h3>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> आयुष्मान भारत (५ लाख मोफत विमा)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> प्रधानमंत्री सुरक्षा विमा योजना</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> प्रधानमंत्री जीवन ज्योती विमा</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> अटल पेन्शन योजना</li>
+                        </ul>
+                    </div>
+
+                    <!-- Employment & Skills -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md border-t-4 border-amber-500 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-briefcase text-amber-600 text-2xl"></i>
+                            <h3 class="text-xl font-bold text-slate-800">कौशल्याधारित रोजगार</h3>
+                        </div>
+                        <ul class="space-y-2.5 text-sm text-slate-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> प्रधानमंत्री रोजगार सृजन (PMEGP)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> पीएम कौशल विकास योजना ४.०</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> स्टँड अप इंडिया लोन योजना</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-green-600"></i> महिला सक्षमीकरण योजना</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Documents Checklist -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-200">
+                    <h2 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-3">योजनांसाठी आवश्यक कागदपत्रे (Required Documents)</h2>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm font-semibold text-slate-700">
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-id-card text-amber-600"></i> आधार कार्ड</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-credit-card text-amber-600"></i> पॅन कार्ड</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-file-invoice-dollar text-amber-600"></i> उत्पन्न दाखला</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-house text-amber-600"></i> रहिवासी दाखला</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-building-columns text-amber-600"></i> बँक पासबुक</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-mobile-screen text-amber-600"></i> मोबाईल नंबर</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-user text-amber-600"></i> पासपोर्ट फोटो</div>
+                        <div class="p-3 bg-slate-50 rounded-lg flex items-center gap-2"><i class="fa-solid fa-users text-amber-600"></i> रेशन कार्ड</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 7: DOWNLOADS PAGE ================= -->
+        <div id="page-downloads" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">डाउनलोड विभाग (Downloads)</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">अधिकृत माहितीपत्रक व अर्ज डाऊनलोड करा</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Brochure -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="text-2xl">📄</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">संस्था माहिती पुस्तिका (Brochure)</h3>
+                            <p class="text-xs text-slate-500 mt-1">संस्थेची माहिती, उद्दिष्टे, उपक्रम आणि कार्यपद्धती असणारी अधिकृत पुस्तिका.</p>
+                        </div>
+                        <a href="documents/brochure.pdf" download class="w-full text-center py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm">
+                            <i class="fa-solid fa-download mr-1"></i> डाउनलोड करा (Brochure)
+                        </a>
+                    </div>
+
+                    <!-- Survey Form -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="text-2xl">📝</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">ग्राम सर्वेक्षण अर्ज (Survey Form)</h3>
+                            <p class="text-xs text-slate-500 mt-1">लाभार्थी नोंदणी व 'अच्छे दिन' विशेष कार्डसाठी छापील अर्ज.</p>
+                        </div>
+                        <a href="documents/survey_form.pdf" download class="w-full text-center py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm">
+                            <i class="fa-solid fa-download mr-1"></i> फॉर्म डाउनलोड करा
+                        </a>
+                    </div>
+
+                    <!-- Member Form -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="text-2xl">👥</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">सदस्य नोंदणी फॉर्म</h3>
+                            <p class="text-xs text-slate-500 mt-1">संस्थेचे स्वयंसेवक किंवा सदस्य होण्यासाठी अधिकृत अर्ज.</p>
+                        </div>
+                        <a href="documents/member_form.pdf" download class="w-full text-center py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm">
+                            <i class="fa-solid fa-download mr-1"></i> डाउनलोड करा
+                        </a>
+                    </div>
+
+                    <!-- Govt Schemes Form -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="text-2xl">🏛</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">सरकारी योजना अर्ज</h3>
+                            <p class="text-xs text-slate-500 mt-1">विविध शासकीय योजनांच्या लाभार्थ्यांसाठी कॉमन अर्ज फॉर्म.</p>
+                        </div>
+                        <a href="documents/schemes_form.pdf" download class="w-full text-center py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm">
+                            <i class="fa-solid fa-download mr-1"></i> डाउनलोड करा
+                        </a>
+                    </div>
+
+                    <!-- Training Guide -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="text-2xl">📚</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">प्रशिक्षण मार्गदर्शिका</h3>
+                            <p class="text-xs text-slate-500 mt-1">महिला व युवकांसाठी स्वयंरोजगार प्रशिक्षण मार्गदर्शक पुस्तक.</p>
+                        </div>
+                        <a href="documents/training_guide.pdf" download class="w-full text-center py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm">
+                            <i class="fa-solid fa-download mr-1"></i> डाउनलोड करा
+                        </a>
+                    </div>
+
+                    <!-- Annual Report -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex flex-col justify-between space-y-4">
+                        <div>
+                            <span class="text-2xl">📑</span>
+                            <h3 class="text-lg font-bold text-slate-800 mt-2">वार्षिक कार्य अहवाल</h3>
+                            <p class="text-xs text-slate-500 mt-1">संस्थेचा अधिकृत वार्षिक प्रगती व कार्य अहवाल.</p>
+                        </div>
+                        <a href="documents/annual_report.pdf" download class="w-full text-center py-2.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm">
+                            <i class="fa-solid fa-download mr-1"></i> डाउनलोड करा
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= PAGE 8: CONTACT PAGE ================= -->
+        <div id="page-contact" class="page-section">
+            <div class="gradient-hero text-white py-12 px-4 text-center">
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-amber-400">मुख्य कार्यालय संपर्क (Contact Us)</h1>
+                <p class="text-slate-200 mt-2 max-w-2xl mx-auto">अधिक माहितीसाठी किंवा मदतीसाठी आमच्याशी संपर्क साधा</p>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 py-12 space-y-12">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                    <!-- Contact Info Cards -->
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 text-lg">कार्यालयाचा पत्ता</h3>
+                                <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                                    नगर-मनमाड हायवे, तहसील रोड, पिंपळस,<br>
+                                    ता. राहाता, जि. अहमदनगर, महाराष्ट्र - ४२३१०९.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 text-lg">दूरध्वनी / मोबाईल क्रमांक</h3>
+                                <p class="text-sm text-slate-700 mt-1 font-semibold space-y-1">
+                                    <span>📞 02423-299040</span><br>
+                                    <span>📱 9403828151</span><br>
+                                    <span>📱 8600196867</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 text-lg">अधिकृत ई-मेल आयडी</h3>
+                                <p class="text-sm text-amber-700 font-bold mt-1">sgabss.mhs@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-md flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 text-lg">कार्यालयीन वेळ</h3>
+                                <p class="text-sm text-slate-600 mt-1">सोमवार ते शनिवार : सकाळी १०:०० ते संध्याकाळी ६:००</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-md">
+                        <h2 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-3">आम्हाला संदेश पाठवा</h2>
+                        <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">आपले पूर्ण नाव *</label>
+                                <input type="text" required placeholder="उदा. राम शिंदे" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm">
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-600 mb-1">ई-मेल आयडी *</label>
+                                    <input type="email" required placeholder="email@example.com" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-600 mb-1">मोबाईल नंबर *</label>
+                                    <input type="tel" required placeholder="98XXXXXXXX" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">विषय</label>
+                                <input type="text" placeholder="संदेशाचा विषय" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-600 mb-1">आपला संदेश / अडचण</label>
+                                <textarea rows="4" placeholder="सविस्तर माहिती लिहा..." class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:outline-none text-sm"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition">
+                                <i class="fa-solid fa-paper-plane mr-2"></i> संदेश पाठवा
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-md">
+                    <h2 class="text-xl font-bold text-slate-900 mb-4 px-2">आमचे स्थान (Google Maps)</h2>
+                    <div class="w-full h-80 rounded-xl overflow-hidden">
+                        <iframe 
+                            class="w-full h-full border-0"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15024.471549419615!2d74.47159784365775!3d19.697003463630252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdc6001099684cf%3A0x6b6ee69cb5a850be!2sRahata%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-slate-900 text-white pt-10 pb-6 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-slate-800">
+            <div class="space-y-3">
+                <h3 class="text-lg font-bold text-amber-400">सुवर्ण गाव अभियान</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    महाराष्ट्रातील ग्रामीण विकास, रोजगार निर्मिती, महिला सक्षमीकरण व शासकीय योजनांचा लाभ सर्वसामान्य नागरिकांपर्यंत पोहोचविणारी अग्रगण्य सेवाभावी संस्था.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-amber-300 mb-3">महत्त्वाचे दुवे</h4>
+                <ul class="space-y-1.5 text-xs text-slate-300">
+                    <li><button onclick="switchTab('about')" class="hover:text-amber-400">आमच्याबद्दल</button></li>
+                    <li><button onclick="switchTab('legal')" class="hover:text-amber-400">कायदेशीर मान्यता</button></li>
+                    <li><button onclick="switchTab('industry')" class="hover:text-amber-400">उद्योग समूह (२२ कंपन्या)</button></li>
+                    <li><button onclick="switchTab('schemes')" class="hover:text-amber-400">शासकीय योजना केंद्र</button></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-amber-300 mb-3">कागदपत्रे व संपर्क</h4>
+                <ul class="space-y-1.5 text-xs text-slate-300">
+                    <li><button onclick="switchTab('downloads')" class="hover:text-amber-400">फॉर्म डाउनलोड</button></li>
+                    <li><button onclick="switchTab('contact')" class="hover:text-amber-400">मुख्य कार्यालय पत्ता</button></li>
+                    <li><a href="mailto:sgabss.mhs@gmail.com" class="hover:text-amber-400">sgabss.mhs@gmail.com</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm font-bold text-amber-300 mb-3">सोशल मीडिया</h4>
+                <div class="flex items-center gap-3 text-lg text-amber-400">
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="w-9 h-9 rounded-full bg-slate-800 flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 pt-4 text-center text-xs text-slate-500">
+            <p>© २०२६ सुवर्ण गाव अभियान बहुउद्देशीय सेवाभावी संस्था. सर्व हक्क सुरक्षित.</p>
+        </div>
+    </footer>
+
+    <!-- SUCCESS TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-emerald-600 text-white px-5 py-3 rounded-xl shadow-2xl hidden flex items-center gap-2 z-50">
+        <i class="fa-solid fa-circle-check text-xl"></i>
+        <span id="toast-message" class="text-sm font-medium">आपला संदेश यशस्वीरीत्या पाठवला आहे!</span>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Tab Switcher Logic
+        function switchTab(tabId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            // Remove active style from all desktop nav buttons
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => link.classList.remove('active-nav'));
+
+            // Show target section
+            const activeSec = document.getElementById('page-' + tabId);
+            if (activeSec) {
+                activeSec.classList.add('active');
+            }
+
+            // Highlight target nav link
+            const activeNav = document.getElementById('nav-' + tabId);
+            if (activeNav) {
+                activeNav.classList.add('active-nav');
+            }
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // If Home tab is selected, trigger counters
+            if (tabId === 'home') {
+                runCounters();
+            }
+        }
+
+        // Mobile Menu Drawer Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Live Animated Counter Logic
+        function runCounters() {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                counter.innerText = '0';
+                const target = +counter.getAttribute('data-target');
+                const increment = Math.max(1, Math.ceil(target / 80));
+
+                const update = () => {
+                    const current = +counter.innerText;
+                    if (current < target) {
+                        counter.innerText = Math.min(target, current + increment);
+                        setTimeout(update, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                update();
+            });
+        }
+
+        // Filter 22 Industries List
+        function filterIndustries() {
+            const query = document.getElementById('industry-search').value.toLowerCase();
+            const cards = document.querySelectorAll('.industry-card');
+
+            cards.forEach(card => {
+                const text = card.innerText.toLowerCase();
+                if (text.includes(query)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Contact Form Submission Handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            document.getElementById('contact-form').reset();
+
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 4000);
+        }
+
+        // Initialize counters on load
+        window.addEventListener('DOMContentLoaded', () => {
+            runCounters();
+        });
+    </script>
+</body>
+</html>
