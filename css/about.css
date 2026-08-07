@@ -1,0 +1,22 @@
+.about-banner{
+    background: linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+                url("../images/about-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.about-banner h1{
+    font-size: 52px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.about-banner p{
+    font-size: 22px;
+    max-width: 800px;
+    margin: auto;
+}
